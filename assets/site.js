@@ -54,6 +54,7 @@
     });
   });
   const search = document.querySelector('[data-demo-search]');
+  const situation = document.querySelector('[data-demo-situation]');
   if (search) {
     const rows = [...document.querySelectorAll('[data-demo-row]')];
     const count = document.getElementById('sample-count');
@@ -62,13 +63,16 @@
       const q = normalize(search.value);
       let visible = 0;
       rows.forEach((row) => {
-        const hit = !q || normalize(row.textContent).includes(q);
+        const textHit = !q || normalize(row.textContent).includes(q);
+        const situationHit = !situation || situation.value === 'all' || row.dataset.situation === situation.value;
+        const hit = textHit && situationHit;
         row.hidden = !hit;
         if (hit) visible++;
       });
       if (count) count.textContent = `${visible} de ${rows.length} turmas de exemplo`;
     };
     search.addEventListener('input', update);
+    situation?.addEventListener('change', update);
     update();
   }
 })();
