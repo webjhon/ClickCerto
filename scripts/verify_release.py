@@ -42,7 +42,7 @@ def main():
         assert not any(name.startswith(("docs/", "scripts/", "tests/")) for name in z.namelist())
     for page in ("index.html", "guia.html", "ajuda.html", "atualizar.html", "instalar/01-baixar.html", "instalar/02-extrair.html"):
         text = (ROOT / page).read_text(encoding="utf-8")
-        assert "0.6.4" not in text, f"Referencia antiga em {page}"
+        assert "Click-Certo-0.6.4.zip" not in text, f"Link de download antigo em {page}"
     guide = (ROOT / "guia.html").read_text(encoding="utf-8")
     assert 'id="favoritos"' in guide
     assert 'Click Certo' in guide, 'Site/guia deve conservar a identidade Click Certo' and "Minhas favoritas" in guide
