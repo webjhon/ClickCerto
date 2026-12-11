@@ -1,0 +1,19 @@
+name: Validar pacote e guia
+
+on:
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  validar-release:
+    name: Verificar ZIP e site
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Conferir pacote, versao, checksum e guia
+        run: python scripts/verify_release.py
+      - name: Conferir sintaxe JavaScript do site
+        run: node --check assets/site.js
