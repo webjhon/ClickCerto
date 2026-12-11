@@ -11,7 +11,7 @@ Para validar em HTTP local, execute `python -m http.server 8000` nesta pasta e a
 
 ## Como hospedar
 
-Publique todos os arquivos desta pasta juntos em uma hospedagem estatica autorizada. Por exemplo, em um repositório GitHub Pages. O arquivo de download deve permanecer em `downloads/Click-Certo-0.6.5.zip`.
+Publique todos os arquivos desta pasta juntos em uma hospedagem estatica autorizada. Por exemplo, em um repositório GitHub Pages. O arquivo de download deve permanecer em `downloads/GVTOP-0.6.5.zip`.
 
 A pagina contem uma referencia ao Portal do Professor, mas nao armazena suas credenciais. Uma hospedagem publica torna o pacote da extensao acessivel a quem souber o link: escolha onde compartilhar com cuidado e verifique as normas institucionais. O meta noindex nao e controle de acesso.
 
@@ -27,6 +27,10 @@ A pagina contem uma referencia ao Portal do Professor, mas nao armazena suas cre
 - downloads/: arquivo ZIP para instalacao
 
 O Chrome nao permite links normais diretos para chrome://extensions. Use o botao Copiar endereco, na terceira etapa. Instalacoes manuais nao recebem atualizacoes automaticas.
+
+## Nova identidade da extensão na 0.6.5
+
+A extensão passa a se chamar **GVTOP** no Chrome e seu pacote é **GVTOP-0.6.5.zip**. Este site/repositório continua sendo o **Click Certo**, guia público de instalação e uso do GVTOP. O laboratório privado permanece GV Extension. As chaves e dados de favoritos e observações não são renomeados.
 
 ## Novidade na 0.6.5
 

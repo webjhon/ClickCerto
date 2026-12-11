@@ -1,4 +1,6 @@
-# Click Certo 0.6.5 — favoritos de disciplinas
+# GVTOP 0.6.5 — favoritos de disciplinas
+
+**Nome da extensão:** GVTOP. **Site/guia de instalação:** Click Certo. A mudança de nome ocorreu após a validação de favoritos, antes da publicação da release 0.6.5.
 
 A nova versão acrescenta estrela por disciplina, painel lateral **Minhas favoritas**, registros separados pelo ano selecionado e filtro exclusivo. Favoritar uma disciplina não favorita automaticamente outras do mesmo código de turma.
 
