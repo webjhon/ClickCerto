@@ -1,6 +1,6 @@
 # Click Certo - site de instalacao e guia
 
-Versao da extensao distribuida: 0.6.4
+Versao da extensao distribuida: 0.6.5
 
 Desenvolvido por Professor João Carlos. Copyright (c) 2026.
 
@@ -11,7 +11,7 @@ Para validar em HTTP local, execute `python -m http.server 8000` nesta pasta e a
 
 ## Como hospedar
 
-Publique todos os arquivos desta pasta juntos em uma hospedagem estatica autorizada. Por exemplo, em um repositório GitHub Pages. O arquivo de download deve permanecer em `downloads/Click-Certo-0.6.4.zip`.
+Publique todos os arquivos desta pasta juntos em uma hospedagem estatica autorizada. Por exemplo, em um repositório GitHub Pages. O arquivo de download deve permanecer em `downloads/Click-Certo-0.6.5.zip`.
 
 A pagina contem uma referencia ao Portal do Professor, mas nao armazena suas credenciais. Uma hospedagem publica torna o pacote da extensao acessivel a quem souber o link: escolha onde compartilhar com cuidado e verifique as normas institucionais. O meta noindex nao e controle de acesso.
 
@@ -28,6 +28,10 @@ A pagina contem uma referencia ao Portal do Professor, mas nao armazena suas cre
 
 O Chrome nao permite links normais diretos para chrome://extensions. Use o botao Copiar endereco, na terceira etapa. Instalacoes manuais nao recebem atualizacoes automaticas.
 
-## Novidade na 0.6.4
+## Novidade na 0.6.5
 
-A busca do Portal do Professor agora inclui um filtro visual de Situação: Todas / Liberadas (verde) / Bloqueadas (cadeado). Ele atua apenas nas linhas exibidas e não altera dados do GV.
+Agora &eacute; poss&iacute;vel marcar disciplinas individualmente com estrelas e consult&aacute;-las na caixa lateral **Minhas favoritas**, organizadas pelo ano selecionado no GV. O filtro **Mostrar somente favoritas** funciona com busca vazia, Situa&ccedil;&atilde;o Todas e filtros nativos do GV em Todos.
+
+Os favoritos permanecem no armazenamento local do Chrome, separados das observa&ccedil;&otilde;es. A atualiza&ccedil;&atilde;o preserva os cinco atalhos, a busca, o filtro de situa&ccedil;&atilde;o e as anota&ccedil;&otilde;es.
+
+O ZIP de distribui&ccedil;&atilde;o cont&eacute;m somente os 18 arquivos da extens&atilde;o, sem os estudos internos do laborat&oacute;rio.
